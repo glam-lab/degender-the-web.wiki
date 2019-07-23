@@ -2,8 +2,11 @@ As documented in the [README](../blob/master/README.md), _Degender the Web_ is a
 
 I am guided by [Value Sensitive Design](https://en.wikipedia.org/wiki/Value_sensitive_design) theories and methodologies, though I aim to apply the VSD approach at [the speed of social media](https://www.socialmediatoday.com/content/social-media-and-speed-trust). While the direct stakeholders of this project are the users who seek to change their attitudes and behavior, design must also attend to the potential impacts on trans, non-binary, and gender-non-conforming persons whose pronouns cannot be assumed in a predominantly cisgender society and who may often be misgendered.
 
-Explicitly supported values for this project include
-* respect for persons: the tool should respect trans-dominant spaces and individuals' stated pronouns whenever possible;
-* transparency: the behavior of the tool should be made apparent to the user;
-* privacy: the tool should not reveal information about the user's browsing behavior;
-* autonomy or ["user control and freedom"](https://www.nngroup.com/articles/ten-usability-heuristics/): it should be easy to revert the content changes made by this extension, and it should never permanently alter the user's writing.
+
+The project is motivated by a concern for social justice and equality, both values of universalism as identified by [Schwartz](https://en.wikipedia.org/wiki/Theory_of_Basic_Human_Values). Further values explicitly supported in this project include the following.
+
+* Respect for persons: The tool should respect trans-dominant spaces and individuals' stated pronouns whenever possible. 
+* Collaboration and humility: As much as possible, this tool should be designed with stakeholders, and not just for them. I will defer to the lived experiences of others.
+* Transparency: The behavior of the tool should be made apparent to the user.
+* Privacy: The tool should not reveal information about the user's browsing behavior.
+* Autonomy (or ["user control and freedom"](https://www.nngroup.com/articles/ten-usability-heuristics/)): It should be easy to revert the content changes made by this extension, and it should never permanently alter the user's writing.
