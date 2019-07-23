@@ -57,7 +57,7 @@ Finally, we must also consider...
 
 * It should not run on sites that are technically incompatible ([#7](../issues/7)). Crowdsourcing will help to identify these sites. A more experienced Chrome extension developer might help me identify the root cause and resolve the issue.
 
-## Release 1.0
+## Public release
 
 Release 1.0 will include a social media campaign and an "origin story" post. I hope to make this tool go viral. Advice and assistance from the Communications Office will be of vital importance. 
 
