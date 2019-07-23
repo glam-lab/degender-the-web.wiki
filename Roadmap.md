@@ -49,7 +49,7 @@ These policies will be explained in the [privacy policy](../issues/17). See also
 
 * It should have an easy way to restore the original text ([#28](../issues/28)) when the user wants to see the original pronouns.
 * It should be easy to configure local exceptions for pages and sites ([#5](../issues/5)), and ideally for persons and topics ([#36](../issues/36)).
-* It must not alter user input, whether in forms ([#29]()../issues/29)), on document editing sites such as Google Docs, or on social media sites such as Facebook ([#20](../issues/20)). The developer release will be important for identifying such sites.
+* It must not alter user input, whether in forms ([#29](../issues/29)), on document editing sites such as Google Docs, or on social media sites such as Facebook ([#20](../issues/20)). The developer release will be important for identifying such sites.
 
 Finally, we must also consider...
 
