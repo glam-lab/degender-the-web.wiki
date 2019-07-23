@@ -10,7 +10,7 @@ To get early feedback on the design, I am circulating design documents and proto
 
 *Not yet contacted.
 
-Early design input will be acknowledged by name or anonymously according to the contributor's preference.
+In the spirit of collaboration, all contributions to design and implementation will be acknowledged. To respect contributors' need for safety, acknowledgments may be anonymous. Contributors will be explicitly asked whether they prefer to be acknowledged by name or anonymously.
 
 ## Developer release
 
