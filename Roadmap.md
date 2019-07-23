@@ -55,9 +55,10 @@ These policies will be explained in the [privacy policy](https://github.com/Prof
 
 Finally, we must also consider...
 
-### Usability and performance
+### Usability
 
 * It should not run on sites that are technically incompatible ([#7](https://github.com/ProfJanetDavis/degender-the-web/issues/7)). Crowdsourcing will help to identify these sites. A more experienced Chrome extension developer might help me identify the root cause and resolve the issue.
+* [Performance issues](https://github.com/ProfJanetDavis/degender-the-web/issues?q=label%3Aperformance) should be addressed.
 
 ## Public release
 
