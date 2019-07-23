@@ -1,5 +1,3 @@
-# Roadmap
-
 I am currently planning a design review, a developer release, and an initial public release (1.0).
 
 ## Design review
