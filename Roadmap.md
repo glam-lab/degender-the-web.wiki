@@ -34,7 +34,7 @@ It is important that users understand the behavior of the browser extension.
 
 * It should show which pronouns have been changed, and by elimination, which have not.
 * It should indicate that it has modified the text and provide an easy way to restore the original text ([#28](https://github.com/ProfJanetDavis/degender-the-web/issues/28)).
-* When it does not replace pronouns, it should explain why not ([#35](https://github.com/ProfJanetDavis/degender-the-web/issues/35)). To show respect for persons, it should not provide a way to override the decision not to replace pronouns.
+* When it does not replace pronouns, it should explain why not ([#35](https://github.com/ProfJanetDavis/degender-the-web/issues/35)). 
 * It must have a privacy policy ([#17](https://github.com/ProfJanetDavis/degender-the-web/issues/17)).
 
 ### Privacy
