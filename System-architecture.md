@@ -4,6 +4,10 @@ _Warning: Linked documentation is written for a technical audience._
 
 This system is a [Chrome extension](https://developer.chrome.com/extensions/) and specifically a [content script](https://developer.chrome.com/extensions/content_scripts). 
 
+The code is organized using ES6 modules. Following the pattern given [here](https://medium.com/@otiai10/how-to-use-es6-import-with-chrome-extension-bd5217b9c978), [```content.js```](https://github.com/ProfJanetDavis/degender-the-web/blob/master/src/content.js) is a stub which loads the ```main()``` function from the module [```main.js```](https://github.com/ProfJanetDavis/degender-the-web/blob/master/src/main.js).  
+
+In service of transparency, the system configuration is self-documenting wherever possible.  A [```Makefile```](https://github.com/ProfJanetDavis/degender-the-web/blob/master/Makefile) is used to include and, if necessary, construct JSON-formatted configuration data.
+
 ## Text manipulation
 
 The Javascript natural language processing (NLP) engine [Compromise](https://github.com/spencermountain/compromise) is used for [pattern matching with part of speech tags](https://observablehq.com/@spencermountain/compromise-match-syntax?collection=@spencermountain/nlp-compromise) as well as text manipulation. See also [API documentation](https://observablehq.com/@spencermountain/compromise-api?collection=@spencermountain/nlp-compromise). 
