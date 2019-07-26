@@ -11,3 +11,5 @@ The project is motivated by a concern for **social justice and equality**, which
 * **Transparency**: The behavior of the tool should be made apparent to the user.
 * **Privacy**: The tool should not reveal information about the user's browsing behavior.
 * **Autonomy** (or ["user control and freedom"](https://www.nngroup.com/articles/ten-usability-heuristics/)): It should be easy to revert the content changes made by this extension, and it should never permanently alter the user's writing.
+
+I acknowledge some discomfort with the concept of erasing gender on the Web.  This tool stands in tension with recognizing the harassment and discrimination faced by women on social media and in the tech industry.  I proceed in the spirit of solidarity: that gender should not make anyone, cis or trans, a target.
