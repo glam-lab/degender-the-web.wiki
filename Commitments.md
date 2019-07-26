@@ -5,7 +5,7 @@ I am guided by [Value Sensitive Design](https://en.wikipedia.org/wiki/Value_sens
 
 The project is motivated by a concern for **social justice and equality**, which are both universalist values as identified by [Schwartz](https://en.wikipedia.org/wiki/Theory_of_Basic_Human_Values). Further values explicitly supported in this project include the following.
 
-* **Respect for persons**: The tool should respect trans-dominant spaces and individuals' stated pronouns whenever possible. 
+* **Respect for persons**: The tool should respect trans-dominant spaces and individuals' stated personal pronouns whenever possible.  More broadly, this tool should adhere to [trans-inclusive design](https://alistapart.com/article/trans-inclusive-design) guidelines.
 * **Collaboration and humility**: As much as possible, this tool should be designed with stakeholders, and not just for them. When making design decisions, I will defer to the lived experiences of others.
 * **Safety**: Acknowledgment of contributions must be balanced with the potential risks of outing persons who are trans, non-binary, or gender-non-conforming. Always defer to contributors' preferences regarding public acknowledgment.
 * **Transparency**: The behavior of the tool should be made apparent to the user.
