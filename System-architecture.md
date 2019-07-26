@@ -6,7 +6,7 @@ This system is a [Chrome extension](https://developer.chrome.com/extensions/) an
 
 The code in the ```src``` directory is organized using ES6 modules. Following the pattern given [here](https://medium.com/@otiai10/how-to-use-es6-import-with-chrome-extension-bd5217b9c978), [```content.js```](https://github.com/ProfJanetDavis/degender-the-web/blob/master/src/content.js) is a stub which loads the ```main()``` function from the module [```main.js```](https://github.com/ProfJanetDavis/degender-the-web/blob/master/src/main.js).  
 
-In service of transparency, the system configuration is self-documenting wherever possible.  Data files are located in the ```data``` directory. A [```Makefile```](https://github.com/ProfJanetDavis/degender-the-web/blob/master/Makefile) that invokes the C preprocessor is used to include and, if necessary, construct JSON-formatted configuration data.
+In service of transparency, the system configuration is self-documenting wherever possible.  Data files are located in the ```data``` directory. A [```Makefile```](https://github.com/ProfJanetDavis/degender-the-web/blob/master/Makefile) that invokes the C preprocessor is used to include and, if necessary, construct JSON-formatted configuration data. Source files that require preprocessing are named ```*.pp.js``` .
 
 ## Text manipulation
 
