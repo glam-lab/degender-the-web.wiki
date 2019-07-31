@@ -1,30 +1,24 @@
-I am currently planning a design review, a developer release, and an initial public release (1.0).
+I am currently planning a design review, a beta release, and an initial public release (1.0).
 
 ## Design review
 
-To get early feedback on the design, I am circulating design documents and prototypes to stakeholders in my extended community, and to colleagues with relevant expertise. So far this includes, or may include,
-* A small group of Facebook friends with technical backgrounds who are trans, binary, or gender-non-conforming;
-* Whitman Communications staff;
-* A committee of Whitman students with relevant backgrounds and expertise [what is the committee called? Clarify with Juli]*;
-* A Slack organization for trans tech workers*.
-
-*Not yet contacted.
+To get early feedback on the design, I am circulating design documents and prototypes to stakeholders in my extended community, and to colleagues with relevant expertise. So far this includes a few Facebook friends with relevant connections to the project content, and Whitman Communications staff.
 
 In the spirit of collaboration, all contributions to design and implementation will be acknowledged. To respect contributors' need for safety, acknowledgments may be anonymous. Contributors will be explicitly asked whether they prefer to be acknowledged by name or anonymously.
 
 An important part of assessing usability is eating my own dogfood. Using the extension myself tells me what must not be broken before a developer release.
 
-## Developer release
+## Beta release
 
-The developer release is intended as a beta test. Critical features to support design [[commitments]] should be substantively in place. This includes:
+The [beta release](https://github.com/ProfJanetDavis/degender-the-web/milestone/1) will go to a broader group, including a LGBTQ tech worker Slack and the Whitman College Pronoun Committee, pending IRB approval. Critical features to support design [[commitments]] should be substantively in place. This includes:
 
 ### Respect for persons
 
 The goal of this tool is to challenge the practice that gendered pronouns are the default. It is not to impose the singular "they" on everyone. It is important to respect the pronouns of those who have explicitly stated them, including cis persons as well as those who are trans, genderqueer, or non-binary.
 
+* It should not run on pages that "smell like" queer- or trans-friendly spaces ([#34](https://github.com/ProfJanetDavis/degender-the-web/issues/34)).
 * It should not run on domains known to be queer- or trans-dominated ([#33](https://github.com/ProfJanetDavis/degender-the-web/issues/33)).
 * Whenever possible, it should not run on pages naming persons who have publicly stated their use of gendered pronouns ([#26](https://github.com/ProfJanetDavis/degender-the-web/issues/26)).
-* It should not run on pages that "smell like" queer- or trans-friendly spaces ([#34](https://github.com/ProfJanetDavis/degender-the-web/issues/34)).
 
 This release is important because it will facilitate crowdsourcing additional domains, persons, and keywords to exclude from degendering. The documentation should invite further contributions.
 
@@ -45,7 +39,7 @@ This extension will not transmit any information that could provide evidence of 
 * All natural language processing will take place within the browser; 
 * [Local exceptions](https://github.com/ProfJanetDavis/degender-the-web/issues/36), when implemented, will be stored in a configuration file for this extension, and not in browser cookies which could theoretically be accessed by malicious users or sites.
 
-These policies will be explained in the [privacy policy](https://github.com/ProfJanetDavis/degender-the-web/issues/17). See also [[architecture]].
+These policies will be explained in the [privacy policy](https://github.com/ProfJanetDavis/degender-the-web/issues/17). See also [[system architecture]].
 
 ### Autonomy
 
@@ -62,7 +56,7 @@ Finally, we must also consider...
 
 ## Public release
 
-I hope to make this tool go viral. Release 1.0 will include a social media campaign and an "origin story" essay. Advice and assistance from the Communications Office will be of vital importance. 
+I hope to make this tool go viral. [Release 1.0](https://github.com/ProfJanetDavis/degender-the-web/milestone/2) will include a social media campaign and an "origin story" essay. Advice and assistance from the Communications Office will be of vital importance. 
 
 For a public release, the tool must have a [Web site](https://github.com/ProfJanetDavis/degender-the-web/issues/18) and [icon](https://github.com/ProfJanetDavis/degender-the-web/issues/13). It must be [packaged for the Chrome store](https://github.com/ProfJanetDavis/degender-the-web/issues/19). 
 
