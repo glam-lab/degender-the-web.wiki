@@ -3,6 +3,7 @@ _Warning: Linked documentation is written for a technical audience._
 ## Platform
 
 This system is a [Chrome extension](https://developer.chrome.com/extensions/) and specifically a [content script](https://developer.chrome.com/extensions/content_scripts). 
+It will eventually be distributed through the [Chrome Web Store](https://developer.chrome.com/webstore/publish).
 
 The code in the ```src``` directory is organized using ES6 modules. Following the pattern given [here](https://medium.com/@otiai10/how-to-use-es6-import-with-chrome-extension-bd5217b9c978), [```content.js```](https://github.com/ProfJanetDavis/degender-the-web/blob/master/src/content.js) is a stub which loads the ```main()``` function from the module [```main.js```](https://github.com/ProfJanetDavis/degender-the-web/blob/master/src/main.js).  
 
