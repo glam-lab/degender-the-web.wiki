@@ -37,7 +37,7 @@ This extension will not transmit any information that could provide evidence of 
 
 * No information will be transmitted by the extension;
 * All natural language processing will take place within the browser; 
-* [Local exceptions](https://github.com/ProfJanetDavis/degender-the-web/issues/36), when implemented, will be stored in a configuration file for this extension, and not in browser cookies which could theoretically be accessed by malicious users or sites.
+* Local exceptions ([#5](https://github.com/ProfJanetDavis/degender-the-web/issues/5), [#36](https://github.com/ProfJanetDavis/degender-the-web/issues/36)), when implemented, should be protected against access by malicious users or sites.
 
 These policies will be explained in the [privacy policy](https://github.com/ProfJanetDavis/degender-the-web/issues/17). See also [[system architecture]].
 
