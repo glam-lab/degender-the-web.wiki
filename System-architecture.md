@@ -17,3 +17,13 @@ The Javascript natural language processing (NLP) engine [Compromise](https://git
 Though Compromise is [designed to be fast](https://observablehq.com/@spencermountain/compromise-performance?collection=@spencermountain/nlp-compromise), loading text into the Compromise NLP engine comes at a considerable computational cost, greater than any particular match or replacement. Therefore, [native JavaScript regular expressions](https://www.w3schools.com/jsref/jsref_obj_regexp.asp) are used to decide whether to incur the cost of NLP on individual text nodes.
 
 Ideally the system would use a Compromise plug-in for tagging. However, according to the chief developer, [that never really worked out](https://github.com/spencermountain/compromise/issues/599). He has offered to make pronoun tagging more robust in v12.
+
+## Testing
+
+End-to-end tests are provided in the file [test.html](https://github.com/glam-lab/degender-the-web/blob/master/test.html). If Chrome is your default browser, view this page by running `make test-e2e`.
+
+Automated testing is [underway](https://github.com/glam-lab/degender-the-web/issues/2). Tests are written using the [Mocha](https://mochajs.org/) test framework and the [Chai](https://www.chaijs.com/) assertion engine. The current "test driver" is [Mocha in the browser](https://medium.com/dailyjs/running-mocha-tests-as-native-es6-modules-in-a-browser-882373f2ecb0).  Run with `make test`, which first starts a web server and then opens `mocha/index.html' in Chrome.
+
+This [Mocha tutorial](https://blog.logrocket.com/a-quick-and-complete-guide-to-mocha-testing-d0e0ea09f09d/) may be useful for writing new tests.
+
+See [#71](https://github.com/glam-lab/degender-the-web/issues/71) for documentation of issues with the current test setup and possible alternatives.
