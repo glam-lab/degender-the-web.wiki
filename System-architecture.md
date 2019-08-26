@@ -22,7 +22,7 @@ Ideally the system would use a Compromise plug-in for tagging. However, accordin
 
 End-to-end tests are provided in the file [test.html](https://github.com/glam-lab/degender-the-web/blob/master/test.html). If Chrome is your default browser, view this page by running `make test-e2e`.
 
-Automated testing is [underway](https://github.com/glam-lab/degender-the-web/issues/2). Tests are written using the [Mocha](https://mochajs.org/) test framework and the [Chai](https://www.chaijs.com/) assertion engine. The current "test driver" is [Mocha in the browser](https://medium.com/dailyjs/running-mocha-tests-as-native-es6-modules-in-a-browser-882373f2ecb0).  Run with `make test`, which first starts a web server and then opens `mocha/index.html' in Chrome.
+Automated testing is [underway](https://github.com/glam-lab/degender-the-web/issues/2). Tests are written using the [Mocha](https://mochajs.org/) test framework and the [Chai](https://www.chaijs.com/) assertion engine. The current "test driver" is [Mocha in the browser](https://medium.com/dailyjs/running-mocha-tests-as-native-es6-modules-in-a-browser-882373f2ecb0).  Run with `make test`, which first starts a web server and then opens `mocha/index.html` in Chrome.
 
 This [Mocha tutorial](https://blog.logrocket.com/a-quick-and-complete-guide-to-mocha-testing-d0e0ea09f09d/) may be useful for writing new tests.
 
