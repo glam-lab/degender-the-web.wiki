@@ -24,6 +24,6 @@ End-to-end tests are provided in the file [test.html](https://github.com/glam-la
 
 Automated testing is [underway](https://github.com/glam-lab/degender-the-web/issues/2). Tests are written using the [Mocha](https://mochajs.org/) test framework and the [Chai](https://www.chaijs.com/) assertion engine. The current "test driver" is [Mocha in the browser](https://medium.com/dailyjs/running-mocha-tests-as-native-es6-modules-in-a-browser-882373f2ecb0).  Run with `make test`, which first starts a web server and then opens `mocha/index.html` in Chrome.
 
-Test scripts should be placed in the `test` directory and imported in `mocha/run.js`. This [Mocha tutorial](https://blog.logrocket.com/a-quick-and-complete-guide-to-mocha-testing-d0e0ea09f09d/) may be useful for writing new tests.
+Test scripts should be placed in the `test` directory and imported in `mocha/run.js`. This [Mocha tutorial](https://blog.logrocket.com/a-quick-and-complete-guide-to-mocha-testing-d0e0ea09f09d/) may be useful for writing new tests. If the test page comes up blank, [check for syntax errors](https://developer.chrome.com/extensions/tut_debugging).
 
 See [#71](https://github.com/glam-lab/degender-the-web/issues/71) for documentation of issues with the current test setup and possible alternatives.
