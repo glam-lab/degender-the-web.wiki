@@ -3,3 +3,4 @@ This Wiki contains design and technical documentation for collaborators, develop
 * [[Commitments]]
 * [[Roadmap]]
 * [[System architecture]]
+* [[Test architecture]]
