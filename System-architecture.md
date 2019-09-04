@@ -23,29 +23,3 @@ The Javascript natural language processing (NLP) engine [Compromise](https://git
 Though Compromise is [designed to be fast](https://observablehq.com/@spencermountain/compromise-performance?collection=@spencermountain/nlp-compromise), loading text into the Compromise NLP engine comes at a considerable computational cost, greater than any particular match or replacement. Therefore, [native JavaScript regular expressions](https://www.w3schools.com/jsref/jsref_obj_regexp.asp) are used to decide whether to incur the cost of NLP on individual text nodes.
 
 Ideally the system would use a Compromise plug-in for tagging. However, according to the chief developer, [that never really worked out](https://github.com/spencermountain/compromise/issues/599). He has offered to make pronoun tagging more robust in v12.
-
-## Testing
-
-All automated tests are written using the [Mocha](https://mochajs.org/) test framework and the [Chai](https://www.chaijs.com/) assertion engine, preferring [BDD style](https://www.chaijs.com/api/bdd/). 
-
-A web server is required for all tests: `npm run server`. Supporting HTML pages are found in [`test/html`](https://github.com/glam-lab/degender-the-web/tree/master/test/html).
-
-### Unit tests
-
-Unit tests are found in [`test/unit`](https://github.com/glam-lab/degender-the-web/tree/master/test/unit) and run with `npm run unittest`.
-
-To support the use of ES6 modules in the source code, tests are driven through [Mocha in the browser](https://medium.com/dailyjs/running-mocha-tests-as-native-es6-modules-in-a-browser-882373f2ecb0). 
-See [`test/html/unittest.html`](https://github.com/glam-lab/degender-the-web/blob/master/test/html/unittest.html). 
-CLI testing is accomplished with [mocha-headless-chrome](https://github.com/direct-adv-interfaces/mocha-headless-chrome/blob/master/README.md).
-
-### End-to-end tests 
-
-End-to-end tests are found in [`test/e2e`](https://github.com/glam-lab/degender-the-web/tree/master/test/e2e) and run with `npm run e2e-test`. This is [work in progress](https://github.com/glam-lab/degender-the-web/issues/85).
-
-End-to-end tests run directly through `mocha`, using [Puppeteer](https://developers.google.com/web/tools/puppeteer/) to drive the browser. [This tutorial](https://medium.com/@ankit_m/ui-testing-with-puppeteer-and-mocha-part-1-getting-started-b141b2f9e21) was helpful for getting started. 
-
-These automated tests are not _quite_ end-to-end. Rather than running the Chrome extension, each HTML page used for testing must manually load `src/main.js` and run `main()`. One general-purpose example is `test/html/e2e-helper.html`, which takes the contents of a query string and displays them in the page body.
-
-### Manual tests
-
-Manual tests can be found in [`test/html/manual.html`](https://github.com/glam-lab/degender-the-web/blob/master/test/html/manual.html) and, if Chrome is your default web browser, opened with `npm run manual-test`.
