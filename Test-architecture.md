@@ -31,3 +31,5 @@ These automated tests are not _quite_ end-to-end. Rather than running the Chrome
 Of course, the ultimate test is whether the extension behaves as expected in use on real web pages.
 
 Suggested pages to view are linked from the file [`test/index.html`](https://github.com/glam-lab/degender-the-web/blob/master/test/index.html). If Chrome is your default web browser, this page can be opened with `npm run manual-test`.
+
+Developers should add to this list of links as pages that pose interesting problems are encountered.
